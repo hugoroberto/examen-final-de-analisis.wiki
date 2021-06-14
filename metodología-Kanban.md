@@ -92,12 +92,18 @@ En las tareas de entregas del proyecto se llevará tres fases las cuales serán.
           Gestión de proyecto 
          ❖ Calendario del plan del proyecto 
 Para la creación de estas 3 fases e analizado y tomando de cuenta 
+      
+![GESTION DEL PROYECTO](https://user-images.githubusercontent.com/84422949/121966097-4d5a8d80-cd2b-11eb-8c2c-9458af02fa2e.png)
+        
+         CALENDARIO DE ACTIVIDADES
+![FASE 1](https://user-images.githubusercontent.com/84422949/121966293-9874a080-cd2b-11eb-9156-4c48459e3a06.png)
 
-         Fases Tiempo Corresponde
-Fase 1 3 semanas con 3 días Por hacer 
-Fase 2 4 semanas Pendiente 
-Fase 3 3 semanas con 5 días Terminado 
+![FASE 2](https://user-images.githubusercontent.com/84422949/121966303-9f9bae80-cd2b-11eb-816d-68fd7a3277fc.png)
 
-         FASE 1             DESCRIPCION           TIEMPO
-         POR HACER
-      PLANIFICACION         SE
+![FASE 3](https://user-images.githubusercontent.com/84422949/121966316-a75b5300-cd2b-11eb-899b-3c38b16e34e9.png)
+
+           CUADRO TOTAL DE HORAS 
+
+![TOTAL DE HORAS](https://user-images.githubusercontent.com/84422949/121966501-04ef9f80-cd2c-11eb-99e5-17faf1119809.png)
+
+
