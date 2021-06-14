@@ -1,0 +1,1 @@
+![DIAGRAMA](https://user-images.githubusercontent.com/84422949/121967822-4719e080-cd2e-11eb-9bf7-68ff3fd3d46e.png)
